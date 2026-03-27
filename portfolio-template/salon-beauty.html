@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salon Name | Hair & Beauty</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #be185d; --secondary: #fce7f3; --dark: #1f2937; --light: #fff1f2; --accent: #db2777; }
+        body { font-family: system-ui, sans-serif; line-height: 1.6; color: var(--dark); }
+        header { background: white; padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 2px 10px rgba(0,0,0,0.05); }
+        .logo { font-size: 1.5rem; font-weight: 700; color: var(--primary); letter-spacing: -0.5px; }
+        nav a { text-decoration: none; color: var(--dark); margin-left: 2rem; font-weight: 500; }
+        .cta { background: var(--primary); color: white; padding: 0.75rem 1.5rem; text-decoration: none; border-radius: 30px; font-weight: 600; }
+        .hero { background: linear-gradient(135deg, var(--light), var(--secondary)); padding: 6rem 5%; text-align: center; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; color: var(--primary); }
+        .hero p { font-size: 1.25rem; max-width: 600px; margin: 0 auto 2rem; color: #4b5563; }
+        .gallery { padding: 4rem 5%; }
+        .gallery h2 { text-align: center; margin-bottom: 2rem; }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; max-width: 1000px; margin: 0 auto; }
+        .gallery-grid img { width: 100%; height: 250px; object-fit: cover; border-radius: 12px; }
+        .services { padding: 4rem 5%; background: white; }
+        .services h2 { text-align: center; margin-bottom: 3rem; }
+        .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; }
+        .service-card { border: 2px solid var(--secondary); padding: 2rem; border-radius: 16px; transition: all 0.3s; }
+        .service-card:hover { border-color: var(--primary); transform: translateY(-5px); }
+        .service-card h3 { color: var(--primary); margin-bottom: 1rem; }
+        .price { font-size: 1.5rem; font-weight: 700; color: var(--accent); margin: 1rem 0; }
+        .team { padding: 4rem 5%; background: var(--light); }
+        .team h2 { text-align: center; margin-bottom: 3rem; }
+        .team-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; text-align: center; }
+        .team-member { background: white; padding: 2rem; border-radius: 16px; }
+        .team-member img { width: 120px; height: 120px; border-radius: 50%; margin-bottom: 1rem; object-fit: cover; }
+        .team-member h3 { margin-bottom: 0.5rem; }
+        .team-member p { color: #6b7280; font-size: 0.9rem; }
+        .contact { padding: 4rem 5%; background: var(--dark); color: white; }
+        .contact h2 { text-align: center; margin-bottom: 2rem; }
+        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 800px; margin: 0 auto; text-align: center; }
+        .hours { background: rgba(255,255,255,0.1); padding: 1.5rem; border-radius: 12px; }
+        footer { background: #111827; color: #9ca3af; text-align: center; padding: 2rem; }
+        @media (max-width: 768px) { .hero h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Glamour Studio</div>
+        <nav>
+            <a href="#services">Services</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#contact" class="cta">Book Now</a>
+    </header>
+    
+    <section class="hero">
+        <h1>Your Best Look Starts Here</h1>
+        <p>Premium hair and beauty services in a relaxing, luxurious environment. Because you deserve to feel amazing.</p>
+        <a href="#contact" class="cta">Book Your Appointment</a>
+    </section>
+    
+    <section class="gallery" id="gallery">
+        <h2>Our Work</h2>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=400" alt="Hair styling">
+            <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=400" alt="Hair color">
+            <img src="https://images.unsplash.com/photo-1521590832153-0a642b4a4e75?w=400" alt="Balayage">
+            <img src="https://images.unsplash.com/photo-1605497788044-5a32c7078486?w=400" alt="Updo styling">
+        </div>
+    </section>
+    
+    <section class="services" id="services">
+        <h2>Services & Pricing</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>💇 Hair</h3>
+                <p>Cut & Style — from $60<br>Full Colour — from $120<br>Balayage — from $180<br>Highlights — from $150<br>Blowdry — from $45</p>
+                <div class="price">$45 - $200</div>
+            </div>
+            <div class="service-card">
+                <h3>💅 Nails</h3>
+                <p>Manicure — from $35<br>Pedicure — from $45<br>Gel Nails — from $55<br>Nail Art — from $15<br>Shellac Removal — from $20</p>
+                <div class="price">$20 - $80</div>
+            </div>
+            <div class="service-card">
+                <h3>💄 Makeup</h3>
+                <p>Event Makeup — from $70<br>Bridal Makeup — from $150<br>Makeup Lesson — from $90<br>Special Effects — from $100</p>
+                <div class="price">$70 - $200</div>
+            </div>
+            <div class="service-card">
+                <h3>💆 Facial & Beauty</h3>
+                <p>Classic Facial — from $80<br>LED Facial — from $100<br>Eyebrow Shaping — from $25<br>Eyelash Extensions — from $100</p>
+                <div class="price">$25 - $150</div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="team" id="team">
+        <h2>Meet Our Team</h2>
+        <div class="team-grid">
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=200" alt="Stylist">
+                <h3>Sarah Mitchell</h3>
+                <p>Senior Stylist<br>15 years experience</p>
+            </div>
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1594744803329-e58b31de8bf5?w=200" alt="Nail tech">
+                <h3>Emma Chen</h3>
+                <p>Nail Artist<br>Specialist in nail art</p>
+            </div>
+            <div class="team-member">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200" alt="MUA">
+                <h3>Jessica Woods</h3>
+                <p>Makeup Artist<br>Bridal specialist</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="contact" id="contact">
+        <h2>Book Your Visit</h2>
+        <div class="contact-grid">
+            <div>
+                <h3>📍 Location</h3>
+                <p>45 Beauty Lane<br>Shopping District<br>City, QLD 4000</p>
+            </div>
+            <div>
+                <h3>📞 Contact</h3>
+                <p>Phone: (07) 1234 5678<br>Email: hello@glamourstudio.com.au</p>
+            </div>
+            <div class="hours">
+                <h3>🕐 Opening Hours</h3>
+                <p>Mon: Closed<br>Tue-Fri: 9am - 7pm<br>Sat: 9am - 5pm<br>Sun: 10am - 4pm</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 Glamour Studio. Book online or call to schedule.</p>
+    </footer>
+</body>
+</html>

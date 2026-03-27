@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café name | Best Coffee in Town</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --primary: #8B4513; --secondary: #F5DEB3; --dark: #2d2d2d; --light: #fffaf0; }
+        body { font-family: Georgia, serif; line-height: 1.6; color: var(--dark); background: var(--light); }
+        header { background: var(--primary); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; color: white; }
+        .logo { font-size: 1.5rem; font-weight: bold; }
+        nav a { color: white; text-decoration: none; margin-left: 2rem; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.5),rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=1200'); background-size: cover; background-position: center; padding: 8rem 5%; text-align: center; color: white; }
+        .hero h1 { font-size: 3rem; margin-bottom: 1rem; }
+        .hero p { font-size: 1.25rem; margin-bottom: 2rem; }
+        .cta-button { background: var(--secondary); color: var(--primary); padding: 1rem 2rem; text-decoration: none; font-weight: bold; border-radius: 4px; }
+        .menu { padding: 4rem 5%; max-width: 800px; margin: 0 auto; }
+        .menu h2 { text-align: center; margin-bottom: 2rem; color: var(--primary); }
+        .menu-category { margin-bottom: 2rem; }
+        .menu-category h3 { border-bottom: 2px solid var(--primary); padding-bottom: 0.5rem; margin-bottom: 1rem; }
+        .menu-item { display: flex; justify-content: space-between; margin-bottom: 0.5rem; }
+        .info { padding: 4rem 5%; background: var(--primary); color: white; }
+        .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; max-width: 1000px; margin: 0 auto; }
+        .info h3 { margin-bottom: 1rem; }
+        footer { background: var(--dark); color: white; text-align: center; padding: 2rem; }
+        @media (max-width: 768px) { .hero h1 { font-size: 2rem; } }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">The Corner Café</div>
+        <nav>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+    
+    <section class="hero">
+        <h1>Great Coffee, Great Vibes</h1>
+        <p>Freshly roasted coffee & homemade treats in a warm, welcoming atmosphere.</p>
+        <a href="#contact" class="cta-button">Find Us</a>
+    </section>
+    
+    <section class="menu" id="menu">
+        <h2>Our Menu</h2>
+        
+        <div class="menu-category">
+            <h3>☕ Coffee</h3>
+            <div class="menu-item"><span>Espresso</span><span>$3.50</span></div>
+            <div class="menu-item"><span>Latte</span><span>$4.50</span></div>
+            <div class="menu-item"><span>Cappuccino</span><span>$4.50</span></div>
+            <div class="menu-item"><span>Americano</span><span>$4.00</span></div>
+            <div class="menu-item"><span>Flat White</span><span>$4.50</span></div>
+        </div>
+        
+        <div class="menu-category">
+            <h3>🍰 Fresh Baking</h3>
+            <div class="menu-item"><span>Blueberry Muffin</span><span>$4.00</span></div>
+            <div class="menu-item"><span>Chocolate Brownie</span><span>$4.50</span></div>
+            <div class="menu-item"><span>Croissant</span><span>$3.50</span></div>
+            <div class="menu-item"><span>Carrot Cake Slice</span><span>$4.50</span></div>
+        </div>
+        
+        <div class="menu-category">
+            <h3>🥐 Brunch</h3>
+            <div class="menu-item"><span>Avocado Toast</span><span>$14.00</span></div>
+            <div class="menu-item"><span>Eggs Benedict</span><span>$16.00</span></div>
+            <div class="menu-item"><span>Full Breakfast</span><span>$18.00</span></div>
+            <div class="menu-item"><span>Breakfast Bowl</span><span>$15.00</span></div>
+        </div>
+    </section>
+    
+    <section class="info" id="contact">
+        <div class="info-grid">
+            <div>
+                <h3>📍 Find Us</h3>
+                <p>123 Main Street<br>Your Suburb, City<br>QLD 4000</p>
+            </div>
+            <div>
+                <h3>🕒 Opening Hours</h3>
+                <p>Mon-Fri: 6:30am - 4pm<br>Sat-Sun: 7am - 3pm</p>
+            </div>
+            <div>
+                <h3>📞 Contact</h3>
+                <p>Phone: (07) 1234 5678<br>Email: hello@cornercafe.com.au</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <p>&copy; 2026 The Corner Café. All rights reserved.</p>
+    </footer>
+</body>
+</html>
